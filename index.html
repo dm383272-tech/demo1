@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Website</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #b58a8a;
+            color: #333;
+        }
+
+        nav {
+            background: #925252;
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: rgb(240, 231, 231);
+            text-decoration: none;
+            margin: 0 18px;
+            font-size: 17px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ff69b4;
+        }
+
+        section {
+            min-height: 600px;
+            padding: 100px 30px;
+            text-align: center;
+        }
+
+        #home {
+            background: linear-gradient(to right, #ffd6e8, #e0f7ff);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #home h1 {
+            font-size: 55px;
+            margin: 10px;
+            color: #d63384;
+        }
+
+        #home p {
+            font-size: 22px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 14px 30px;
+            background: #d63384;
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 18px;
+        }
+
+        .btn:hover {
+            background: #a61e63;
+        }
+
+        #about {
+            background: white;
+        }
+
+        #services {
+            background: #fff0f6;
+        }
+
+        #gallery {
+            background: #f0f8ff;
+        }
+
+        #contact {
+            background: #222;
+            color: white;
+        }
+
+        h2 {
+            font-size: 40px;
+            color: #d63384;
+            margin-bottom: 25px;
+        }
+
+        #contact h2 {
+            color: #ff69b4;
+        }
+
+        p {
+            font-size: 19px;
+            line-height: 1.7;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            width: 250px;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .card h3 {
+            color: #d63384;
+        }
+
+        .gallery-box {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .photo {
+            width: 250px;
+            height: 180px;
+            background: #ffd6e8;
+            border-radius: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+
+    <section id="home">
+        <h1>Welcome to My Website</h1>
+        <p>Discover something beautiful and amazing.</p>
+        <a href="#about" class="btn">Explore More</a>
+    </section>
+
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            Welcome to our website. We are passionate about
+            creating beautiful and useful experiences for everyone.
+        </p>
+
+        <p>
+            Our goal is to provide quality services with
+            creativity, simplicity and dedication.
+        </p>
+    </section>
+
+
+    <section id="services">
+        <h2>Our Services</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Web Design</h3>
+                <p>Beautiful and modern website designs.</p>
+            </div>
+
+            <div class="card">
+                <h3>Development</h3>
+                <p>Simple and user-friendly web development.</p>
+            </div>
+
+            <div class="card">
+                <h3>Support</h3>
+                <p>Helpful support and guidance for users.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="gallery">
+        <h2>Our Gallery</h2>
+
+        <div class="gallery-box">
+
+            <div class="photo">Photo 1</div>
+            <div class="photo">Photo 2</div>
+            <div class="photo">Photo 3</div>
+
+        </div>
+    </section>
+
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+
+        <p>Email: example@gmail.com</p>
+        <p>Phone:xxxxxxxxx</p>
+        <p>Location: Maharashtra, India</p>
+
+    </section>
+
+
+    <footer>
+        <p>© 2026 My Website. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
